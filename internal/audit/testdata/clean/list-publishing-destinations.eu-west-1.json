@@ -1,0 +1,9 @@
+{
+  "Destinations": [
+    {
+      "DestinationId": "d1a2b3c4d5e6f70811223344556677889",
+      "DestinationType": "S3",
+      "Status": "PUBLISHING"
+    }
+  ]
+}

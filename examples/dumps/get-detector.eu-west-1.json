@@ -1,0 +1,16 @@
+{
+  "CreatedAt": "2019-04-22T09:12:31.000Z",
+  "FindingPublishingFrequency": "SIX_HOURS",
+  "ServiceRole": "arn:aws:iam::111122223333:role/aws-service-role/guardduty.amazonaws.com/AWSServiceRoleForAmazonGuardDuty",
+  "Status": "ENABLED",
+  "UpdatedAt": "2024-03-07T14:51:08.000Z",
+  "Features": [
+    {"Name": "CLOUD_TRAIL", "Status": "ENABLED"},
+    {"Name": "DNS_LOGS", "Status": "ENABLED"},
+    {"Name": "FLOW_LOGS", "Status": "ENABLED"},
+    {"Name": "S3_DATA_EVENTS", "Status": "DISABLED"},
+    {"Name": "EKS_AUDIT_LOGS", "Status": "ENABLED"},
+    {"Name": "EBS_MALWARE_PROTECTION", "Status": "DISABLED"},
+    {"Name": "RDS_LOGIN_EVENTS", "Status": "ENABLED"}
+  ]
+}

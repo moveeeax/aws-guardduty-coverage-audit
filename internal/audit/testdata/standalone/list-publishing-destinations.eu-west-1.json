@@ -1,0 +1,5 @@
+{
+  "Destinations": [
+    {"DestinationId": "e5f60718293a4b5c6d7e8f9001122334", "DestinationType": "S3", "Status": "PENDING_VERIFICATION"}
+  ]
+}

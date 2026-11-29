@@ -1,0 +1,11 @@
+# Built binary, anchored to the repo root so it never matches cmd/<name>/ sources.
+/aws-guardduty-coverage-audit
+/dist/
+/coverage.out
+
+# Local dumps pulled from a real account — these contain account ids.
+/dumps/
+
+# Keep every fixture tracked, whatever the patterns above say.
+!testdata/**
+!examples/**

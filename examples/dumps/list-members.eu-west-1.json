@@ -1,0 +1,8 @@
+{
+  "Members": [
+    {"AccountId": "222233334444", "Email": "platform@example.com", "RelationshipStatus": "Enabled"},
+    {"AccountId": "333344445555", "Email": "data@example.com", "RelationshipStatus": "Enabled"},
+    {"AccountId": "444455556666", "Email": "sandbox@example.com", "RelationshipStatus": "Created"},
+    {"AccountId": "555566667777", "Email": "legacy@example.com", "RelationshipStatus": "Invited"}
+  ]
+}

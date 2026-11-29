@@ -1,0 +1,9 @@
+{
+  "CreatedAt": "2022-01-18T15:30:00.000Z",
+  "FindingPublishingFrequency": "FIFTEEN_MINUTES",
+  "Status": "DISABLED",
+  "UpdatedAt": "2025-11-30T07:00:00.000Z",
+  "Features": [
+    {"Name": "S3_DATA_EVENTS", "Status": "DISABLED"}
+  ]
+}

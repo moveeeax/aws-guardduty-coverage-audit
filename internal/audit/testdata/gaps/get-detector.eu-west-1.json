@@ -1,0 +1,15 @@
+{
+  "CreatedAt": "2019-05-03T10:02:44.000Z",
+  "FindingPublishingFrequency": "SIX_HOURS",
+  "Status": "ENABLED",
+  "UpdatedAt": "2021-08-19T09:11:02.000Z",
+  "Features": [
+    {"Name": "CLOUD_TRAIL", "Status": "ENABLED"},
+    {"Name": "DNS_LOGS", "Status": "ENABLED"},
+    {"Name": "FLOW_LOGS", "Status": "ENABLED"},
+    {"Name": "S3_DATA_EVENTS", "Status": "DISABLED"},
+    {"Name": "EBS_MALWARE_PROTECTION", "Status": "ENABLED"},
+    {"Name": "RDS_LOGIN_EVENTS", "Status": "ENABLED"},
+    {"Name": "LAMBDA_NETWORK_LOGS", "Status": "ENABLED"}
+  ]
+}

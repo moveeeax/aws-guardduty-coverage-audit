@@ -1,0 +1,15 @@
+{
+  "CreatedAt": "2020-09-01T12:00:00.000Z",
+  "FindingPublishingFrequency": "FIFTEEN_MINUTES",
+  "Status": "ENABLED",
+  "DataSources": {
+    "CloudTrail": {"Status": "ENABLED"},
+    "DNSLogs": {"Status": "ENABLED"},
+    "FlowLogs": {"Status": "ENABLED"},
+    "S3Logs": {"Status": "ENABLED"},
+    "Kubernetes": {"AuditLogs": {"Status": "DISABLED"}},
+    "MalwareProtection": {
+      "ScanEc2InstanceWithFindings": {"EbsVolumes": {"Status": "ENABLED"}}
+    }
+  }
+}
